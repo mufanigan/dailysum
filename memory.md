@@ -1,6 +1,6 @@
 # Morning Brief Memory
 
-_Last updated: 2026-12-25_
+_Last updated: 2026-12-28_
 
 ## Active Commitments
 - No new commitments Matt made captured this pass (no Zoom/Teams/Obsidian evidence of new ones — Obsidian vault has had no new commits since 10/16; Daily Notes/Thoughts/GAT content unchanged). See VIPs section for commitments owed *to* him.
@@ -19,7 +19,7 @@ _Last updated: 2026-12-25_
 - **Sublease tenant (ACE, Nicolas Reynares)** — $91,605 still unpaid as of last read.
 
 ## VIPs Owed Response
-_Unconfirmed this pass — no Outlook/Teams/Zoom access (84th consecutive weekday down, as of 12/25). Carried forward as last-known state:_
+_Unconfirmed this pass — no Outlook/Teams/Zoom access (85th consecutive weekday down, as of 12/28). Carried forward as last-known state:_
 - **Kim Segel** — see Dwelling Items above.
 - **Cecilia Rios** — FY27-planning calendar hold (anchor 7/7) and Hub Fire insurance question both still outstanding as of last read.
 - **Ryan Bezenek** — swag ask unanswered; also first call for connector-outage escalation — recommended in the 12/23 brief, still unconfirmed as of 12/25.
@@ -33,7 +33,7 @@ _Unconfirmed this pass — no Outlook/Teams/Zoom access (84th consecutive weekda
 - **LA/Long Beach ILWU Local 26 watchmen strike** — resolved, four-year contract ratified 12/10.
 - **LA/Long Beach on-dock rail backlog** (new, 12/23) — worsening: Long Beach 27,282 import boxes awaiting rail as of 12/8 (+9.2% WoW), ~31.5% waiting 9+ days; Alameda Corridor running ~31 trains/day vs. 150/day capacity. Most concrete near-term risk to DC replenishment cadence out of San Pedro Bay; flagged to Laura Hoegler's thread above.
 - **Asia–Europe/Mediterranean ocean rate spike** (new, 12/23) — spot rates up 9%/6% WoW (week of ~12/15) on European port congestion (Rotterdam terminal fire, since-suspended French tugboat strike) and peak surcharges, even as transpacific rates ease. Secondary risk: capacity pull toward Europe lane could tighten transpacific sailings/equipment. Watching brief only, no action yet.
-- **Section 301 China exclusion snapback** — all 178 exclusions expire **January 9, 2027** (~2 weeks out). New detail (12/25): freight advisers now warning December sailings must clear U.S. customs entry *before* Jan 9 or lose the exclusion — this has shifted from "watch" to "act soon." Still need Trade Compliance to confirm which Ariat Vietnam/China-origin footwear HTS lines ride on these, and whether anything currently in transit risks landing after the cutoff. Escalate priority next brief if still unconfirmed.
+- **Section 301 China exclusion snapback** — all 178 exclusions expire **January 9, 2027 — 12 days out**. Reconfirmed via web search 12/28: no further USTR extension on file; multiple trade advisories note there's no phase-in, entries from Jan 10 revert straight to the standard rate (typically 25%). Still no Trade Compliance confirmation of which Ariat Vietnam/China-origin footwear HTS lines ride on these, or whether anything in transit risks landing after the cutoff — now inside two weeks with zero connector access to chase it internally. Highest-priority item to raise the moment Outlook/Teams returns.
 - **Section 301 structural excess-capacity investigation** (Vietnam/China apparel + footwear, 16 trading partners) — opened 3/11/26, no procedural update this pass; statutory determination window runs into early 2027.
 - **Section 301 forced-labor tariffs** — see Dwelling Items.
 - **Freight market** — volatile, lane-dependent, no single trend. Transpacific (Shanghai–NY) eased ~9% to a 15-week low per late-Nov read; Asia–Europe/Med climbing instead (see above). Don't anchor on one index or one lane.
@@ -60,7 +60,7 @@ _Unconfirmed this pass — no Outlook/Teams/Zoom access (84th consecutive weekda
 - Gallup's "Hack Your Leadership Team Dynamics" (CliftonStrengths Team Grid) — maps who actually drives which kind of decision, not just who's individually strong. Resting against the team's Executing-heavy mix until a concrete example surfaces.
 
 ## Patterns (week-over-week)
-- **Connector outage: Microsoft 365 and Zoom refused again, 84th consecutive weekday since 2026-09-01 (~16.8 calendar weeks), well past the self-imposed 12-week mark.** Escalation to Ryan Bezenek was recommended explicitly in the 12/23 brief; as of 12/25 there is still no confirmed evidence it happened (confirming it would itself require the connectors that are down). Per standing instruction, this is being named plainly rather than re-asked for again — don't keep repeating the escalation request in future briefs, just note whether it's moved.
+- **Connector outage: Microsoft 365 and Zoom refused again, 85th consecutive weekday since 2026-09-01 (~17 calendar weeks), well past the self-imposed 12-week mark.** Escalation to Ryan Bezenek was recommended explicitly in the 12/23 brief; as of 12/28 there is still no confirmed evidence it happened (confirming it would itself require the connectors that are down). Per standing instruction, this is being named plainly rather than re-asked for again — don't keep repeating the escalation request in future briefs, just note whether it's moved.
 - **Ryan Bezenek's unanswered swag ask** — now dozens of consecutive briefs with no named backup owner. Same "no backup owner" gap shows up with Kim Segel's deadline breaches (~124 business days).
 - **Freight-rate reads have diverged repeatedly over recent weeks** (tight → easing → climbing → declining across different indices in the same window) — don't let any single data point become the standing narrative; the honest read is "volatile and lane-dependent." Latest split: transpacific easing, Asia-Europe/Med climbing.
 - **AP/vendor invoice approvals routed to Matt continue to stack** — recurring administrative load, already flagged as a delegation question.
